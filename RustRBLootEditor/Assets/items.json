@@ -759,7 +759,7 @@
     "displayName": "Birthday Cake",
     "shortName": "cakefiveyear",
     "category": "Tool",
-    "OriginalFileSize": 261941,
+    "OriginalFileSize": 318989,
     "isDLC": false
   },
   {
@@ -3475,7 +3475,7 @@
     "displayName": "Code Lock",
     "shortName": "lock.code",
     "category": "Construction",
-    "OriginalFileSize": 212436,
+    "OriginalFileSize": 256138,
     "isDLC": false
   },
   {
@@ -4035,7 +4035,7 @@
     "displayName": "Nailgun",
     "shortName": "pistol.nailgun",
     "category": "Weapon",
-    "OriginalFileSize": 269004,
+    "OriginalFileSize": 271372,
     "isDLC": false
   },
   {
@@ -4665,7 +4665,7 @@
     "displayName": "Ice Sculpture",
     "shortName": "sculpture.ice",
     "category": "Items",
-    "OriginalFileSize": 282439,
+    "OriginalFileSize": 252732,
     "isDLC": true
   },
   {
@@ -4847,14 +4847,14 @@
     "displayName": "Metal horizontal embrasure",
     "shortName": "shutter.metal.embrasure.a",
     "category": "Construction",
-    "OriginalFileSize": 339583,
+    "OriginalFileSize": 273929,
     "isDLC": false
   },
   {
     "displayName": "Metal Vertical embrasure",
     "shortName": "shutter.metal.embrasure.b",
     "category": "Construction",
-    "OriginalFileSize": 334402,
+    "OriginalFileSize": 260791,
     "isDLC": false
   },
   {
@@ -7570,7 +7570,7 @@
     "displayName": "Flight Control Codelock",
     "shortName": "lock.code.a.pilot",
     "category": "Construction",
-    "OriginalFileSize": 204493,
+    "OriginalFileSize": 233746,
     "isDLC": true
   },
   {
@@ -7598,7 +7598,7 @@
     "displayName": "Clump of Mixed Balloons",
     "shortName": "mixedclumpballoon2025",
     "category": "Items",
-    "OriginalFileSize": 171575,
+    "OriginalFileSize": 186839,
     "isDLC": true
   },
   {
@@ -8517,7 +8517,7 @@
     "displayName": "Cream",
     "shortName": "cream",
     "category": "Food",
-    "OriginalFileSize": 179129,
+    "OriginalFileSize": 274909,
     "isDLC": false
   },
   {
@@ -8538,35 +8538,35 @@
     "displayName": "Creamy Pure Healing Tea",
     "shortName": "healingtea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 80135,
+    "OriginalFileSize": 77827,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Healing Tea",
     "shortName": "healingtea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 77466,
+    "OriginalFileSize": 75493,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Max Health Tea",
     "shortName": "maxhealthtea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 79496,
+    "OriginalFileSize": 77433,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Max Health Tea",
     "shortName": "maxhealthtea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 76760,
+    "OriginalFileSize": 75061,
     "isDLC": false
   },
   {
     "displayName": "Milk",
     "shortName": "milk",
     "category": "Food",
-    "OriginalFileSize": 177561,
+    "OriginalFileSize": 273262,
     "isDLC": false
   },
   {
@@ -8594,27 +8594,27 @@
     "displayName": "Creamy Pure Ore Tea",
     "shortName": "oretea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 77815
+    "OriginalFileSize": 75322
   },
   {
     "displayName": "Milky Pure Ore Tea",
     "shortName": "oretea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 75144,
+    "OriginalFileSize": 72962,
     "isDLC": false
   },
   {
     "displayName": "Rich Apple Pie",
     "shortName": "pie.apple.rich",
     "category": "Food",
-    "OriginalFileSize": 268191,
+    "OriginalFileSize": 254946,
     "isDLC": false
   },
   {
     "displayName": "Rich Bear Pie",
     "shortName": "pie.bear.rich",
     "category": "Food",
-    "OriginalFileSize": 269723,
+    "OriginalFileSize": 256766,
     "isDLC": false
   },
   {
@@ -8628,35 +8628,35 @@
     "displayName": "Rich Beef Pie",
     "shortName": "pie.beef.rich",
     "category": "Food",
-    "OriginalFileSize": 272649,
+    "OriginalFileSize": 259682,
     "isDLC": false
   },
   {
     "displayName": "Rich Big Cat Pie",
     "shortName": "pie.bigcat.rich",
     "category": "Food",
-    "OriginalFileSize": 275132,
+    "OriginalFileSize": 262363,
     "isDLC": false
   },
   {
     "displayName": "Rich Chicken Pie",
     "shortName": "pie.chicken.rich",
     "category": "Food",
-    "OriginalFileSize": 269694,
+    "OriginalFileSize": 256688,
     "isDLC": false
   },
   {
     "displayName": "Rich Fish Pie",
     "shortName": "pie.fish.rich",
     "category": "Food",
-    "OriginalFileSize": 258762,
+    "OriginalFileSize": 248558,
     "isDLC": false
   },
   {
     "displayName": "Rich Hunters Pie",
     "shortName": "pie.hunters.rich",
     "category": "Food",
-    "OriginalFileSize": 273711,
+    "OriginalFileSize": 260013,
     "isDLC": false
   },
   {
@@ -8670,98 +8670,98 @@
     "displayName": "Rich Shepherds Pie",
     "shortName": "pie.mutton.rich",
     "category": "Food",
-    "OriginalFileSize": 268048,
+    "OriginalFileSize": 255450,
     "isDLC": false
   },
   {
     "displayName": "Rich Pork Pie",
     "shortName": "pie.pork.rich",
     "category": "Food",
-    "OriginalFileSize": 275241,
+    "OriginalFileSize": 261610,
     "isDLC": false
   },
   {
     "displayName": "Rich Pumpkin Pie",
     "shortName": "pie.pumpkin.rich",
     "category": "Food",
-    "OriginalFileSize": 269119,
+    "OriginalFileSize": 256368,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Cooling Tea",
     "shortName": "purecoolingtea.creamy",
     "category": "Food",
-    "OriginalFileSize": 87630,
+    "OriginalFileSize": 84684,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Cooling Tea",
     "shortName": "purecoolingtea.milky",
     "category": "Food",
-    "OriginalFileSize": 84980,
+    "OriginalFileSize": 82403,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Harvesting Tea",
     "shortName": "pureharvestingtea.creamy",
     "category": "Food",
-    "OriginalFileSize": 80336,
+    "OriginalFileSize": 77558,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Harvesting Tea",
     "shortName": "pureharvestingtea.milky",
     "category": "Food",
-    "OriginalFileSize": 77760,
+    "OriginalFileSize": 75248,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Warming Tea",
     "shortName": "purewarmingtea.creamy",
     "category": "Food",
-    "OriginalFileSize": 82144,
+    "OriginalFileSize": 79310,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Warming Tea",
     "shortName": "purewarmingtea.milky",
     "category": "Food",
-    "OriginalFileSize": 79505,
+    "OriginalFileSize": 76961,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Anti-Rad Tea",
     "shortName": "radiationresisttea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 83005,
+    "OriginalFileSize": 80772,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Anti-Rad Tea",
     "shortName": "radiationresisttea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 80445,
+    "OriginalFileSize": 78557,
     "isDLC": false
   },
   {
     "displayName": "Creamy Pure Scrap Tea",
     "shortName": "scraptea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 76698,
+    "OriginalFileSize": 74411,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Scrap Tea",
     "shortName": "scraptea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 74168,
+    "OriginalFileSize": 72130,
     "isDLC": false
   },
   {
     "displayName": "Skimmed Milk",
     "shortName": "skimmedmilk",
     "category": "Food",
-    "OriginalFileSize": 178701,
+    "OriginalFileSize": 281811,
     "isDLC": false
   },
   {
@@ -8782,14 +8782,14 @@
     "displayName": "Creamy Pure Wood Tea",
     "shortName": "woodtea.pure.creamy",
     "category": "Food",
-    "OriginalFileSize": 76718,
+    "OriginalFileSize": 74079,
     "isDLC": false
   },
   {
     "displayName": "Milky Pure Wood Tea",
     "shortName": "woodtea.pure.milky",
     "category": "Food",
-    "OriginalFileSize": 74031,
+    "OriginalFileSize": 71720,
     "isDLC": false
   },
   {
@@ -8798,5 +8798,131 @@
     "category": "Resources",
     "OriginalFileSize": 239923,
     "isDLC": false
+  },
+  {
+    "displayName": "Alien Costume",
+    "shortName": "alien.costume",
+    "category": "Attire",
+    "OriginalFileSize": 191652,
+    "isDLC": true
+  },
+  {
+    "displayName": "Blueprint Book",
+    "shortName": "blueprintbook",
+    "category": "Component",
+    "OriginalFileSize": 227971,
+    "isDLC": false
+  },
+  {
+    "displayName": "Blueprint Fragment",
+    "shortName": "blueprintfragment",
+    "category": "Component",
+    "OriginalFileSize": 144587,
+    "isDLC": false
+  },
+  {
+    "displayName": "Blueprint Page",
+    "shortName": "blueprintpage",
+    "category": "Component",
+    "OriginalFileSize": 280481,
+    "isDLC": false
+  },
+  {
+    "displayName": "Wool Armor Insert",
+    "shortName": "clothing.mod.armorinsert_wool",
+    "category": "Items",
+    "OriginalFileSize": 325465,
+    "isDLC": false
+  },
+  {
+    "displayName": "Zombie Wumpus Plush",
+    "shortName": "discord.zombie.plushie",
+    "category": "Fun",
+    "OriginalFileSize": 310666,
+    "isDLC": true
+  },
+  {
+    "displayName": "Founders Sheet Metal Double Door",
+    "shortName": "door.double.hinged.metal.founders",
+    "category": "Construction",
+    "OriginalFileSize": 340918,
+    "isDLC": true
+  },
+  {
+    "displayName": "Founders Sheet Metal Door",
+    "shortName": "door.hinged.metal.founders",
+    "category": "Construction",
+    "OriginalFileSize": 249043,
+    "isDLC": true
+  },
+  {
+    "displayName": "Halloween String Lights",
+    "shortName": "halloween.string.lights",
+    "category": "Items",
+    "OriginalFileSize": 75430,
+    "isDLC": true
+  },
+  {
+    "displayName": "Halloween Wreath",
+    "shortName": "halloweenwreath",
+    "category": "Items",
+    "OriginalFileSize": 279816,
+    "isDLC": true
+  },
+  {
+    "displayName": "Cobalt Codelock",
+    "shortName": "lock.code.cobalt",
+    "category": "Construction",
+    "OriginalFileSize": 259839,
+    "isDLC": true
+  },
+  {
+    "displayName": "Mini Fridge",
+    "shortName": "minifridge",
+    "category": "Electrical",
+    "OriginalFileSize": 274473,
+    "isDLC": false
+  },
+  {
+    "displayName": "Rich Crocodile Pie",
+    "shortName": "pie.crocodile.rich",
+    "category": "Food",
+    "OriginalFileSize": 269713,
+    "isDLC": false
+  },
+  {
+    "displayName": "Shears",
+    "shortName": "shears",
+    "category": "Tool",
+    "OriginalFileSize": 126916,
+    "isDLC": false
+  },
+  {
+    "displayName": "Uzi",
+    "shortName": "smg.uzi",
+    "category": "Weapon",
+    "OriginalFileSize": 104931,
+    "isDLC": false
+  },
+  {
+    "displayName": "Tattoo Chair",
+    "shortName": "tattoochair",
+    "category": "Items",
+    "OriginalFileSize": 181281,
+    "isDLC": false
+  },
+  {
+    "displayName": "Skull Wall Lamp",
+    "shortName": "tunalight.skull",
+    "category": "Items",
+    "OriginalFileSize": 196108,
+    "isDLC": true
+  },
+  {
+    "displayName": "Cobalt Metal Chest Plate",
+    "shortName": "vest.metal.cobalt",
+    "category": "Attire",
+    "OriginalFileSize": 280576,
+    "isDLC": true
   }
 ]
